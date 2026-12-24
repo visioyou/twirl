@@ -27,7 +27,7 @@ stays fair and nobody can rig the result from the console.
   doubles.
 - Five wheel color palettes, dark and light mode, and your own image in the
   center of the wheel, saved on your device.
-- English and Bahasa Indonesia interface, switchable in the header.
+- Nine interface languages, switchable in the header: English, Bahasa Indonesia, Bahasa Melayu, Español, Nederlands, 한국어, 日本語, 中文, and العربية (right-to-left). The first visit follows the browser language.
 - Winner announcement with confetti, spin again, or remove the winner from
   the wheel for the next round.
 - Winner history with the time of each pick.

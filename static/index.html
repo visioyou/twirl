@@ -8,7 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23ff4d2e'/%3E%3Cpath d='M50 50 L50 4 A46 46 0 0 1 90 73 Z' fill='%23ffd23f'/%3E%3Cpath d='M50 50 L90 73 A46 46 0 0 1 10 73 Z' fill='%23121212'/%3E%3Cpath d='M50 50 L10 73 A46 46 0 0 1 50 4 Z' fill='%23ffffff'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%23121212'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;600;900&family=Noto+Sans+JP:wght@400;600;900&family=Noto+Sans+SC:wght@400;600;900&family=Noto+Sans+Arabic:wght@400;600;900&display=swap" rel="stylesheet" />
 <style>
   :root{
     --bg:#f4f1ea; --ink:#121212; --accent:#ff4d2e; --accent-dark:#d63a1e;
@@ -22,11 +22,11 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
   body{
-    font-family:"Inter",system-ui,sans-serif;background:var(--bg);color:var(--ink);
+    font-family:"Inter","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--ink);
     min-height:100dvh;display:flex;flex-direction:column;transition:background .2s,color .2s;
   }
   header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 28px;flex-wrap:wrap}
-  .logo{font-family:"Archivo",sans-serif;font-weight:900;font-size:30px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+  .logo{font-family:"Archivo","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Arabic",sans-serif;font-weight:900;font-size:30px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
   .logo .dot{
     width:26px;height:26px;border-radius:50%;flex:none;
     background:conic-gradient(var(--accent) 0 33%,#ffd23f 33% 66%,var(--ink) 66% 100%);
@@ -58,7 +58,7 @@
     position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
     width:96px;height:96px;border-radius:50%;z-index:2;overflow:hidden;
     background:var(--ink);color:#fff;border:5px solid #fff;
-    font-family:"Archivo",sans-serif;font-weight:900;font-size:17px;cursor:pointer;letter-spacing:.04em;
+    font-family:"Archivo","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Arabic",sans-serif;font-weight:900;font-size:17px;cursor:pointer;letter-spacing:.04em;
     box-shadow:0 10px 24px var(--shadow);transition:transform .15s,background .15s;
     background-size:cover;background-position:center;text-shadow:0 2px 8px rgba(0,0,0,.65);
   }
@@ -66,7 +66,7 @@
   .hub:hover:not(:disabled){background-color:var(--accent);transform:translate(-50%,-50%) scale(1.06)}
   .hub:disabled{opacity:.55;cursor:wait}
   .spin-btn{
-    font-family:"Archivo",sans-serif;font-weight:900;font-size:22px;
+    font-family:"Archivo","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Arabic",sans-serif;font-weight:900;font-size:22px;
     background:var(--accent);color:#fff;border:none;border-radius:999px;
     padding:18px 64px;cursor:pointer;letter-spacing:.02em;
     box-shadow:0 12px 28px rgba(255,77,46,.35);transition:transform .15s,background .15s;
@@ -78,8 +78,8 @@
     padding:24px;box-shadow:8px 8px 0 var(--ink);
     display:flex;flex-direction:column;gap:16px;max-height:calc(100dvh - 130px);overflow:auto;
   }
-  .panel h2{font-family:"Archivo",sans-serif;font-weight:900;font-size:22px;letter-spacing:-.01em}
-  .panel h3{font-family:"Archivo",sans-serif;font-size:15px;font-weight:900}
+  .panel h2{font-family:"Archivo","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Arabic",sans-serif;font-weight:900;font-size:22px;letter-spacing:-.01em}
+  .panel h3{font-family:"Archivo","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Arabic",sans-serif;font-size:15px;font-weight:900}
   .panel p{color:var(--muted);font-size:14px;line-height:1.5}
   .section{border-top:2px dashed var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}
   .section:first-of-type{border-top:none;padding-top:0}
@@ -133,7 +133,7 @@
   @keyframes pop{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
   .winner-card .label{font:700 13px "Inter",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
   .winner-card .name{
-    font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(40px,8vw,64px);
+    font-family:"Archivo","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Arabic",sans-serif;font-weight:900;font-size:clamp(40px,8vw,64px);
     line-height:1.05;letter-spacing:-.02em;margin:14px 0 8px;word-break:break-word;
   }
   .winner-card p{color:var(--muted);margin-bottom:26px}
@@ -177,9 +177,22 @@
     .logo{font-size:22px;gap:7px}.logo .dot{width:20px;height:20px;border-width:2px}
     .header-actions{flex-wrap:nowrap;gap:6px}
     .header-actions .ghost-btn,select.ghost-btn{padding:6px 9px;font-size:12px;border-width:2px}
-    #shareBtn,#fullscreenBtn{max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    #shareBtn,#fullscreenBtn{max-width:24vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .header-actions{flex:1;justify-content:flex-end;min-width:0}
+    #langSelect{max-width:96px;min-width:0}
+    .logo{flex:none}
+    #shareBtn,#fullscreenBtn{font-size:0;padding:6px 10px}
+    #shareBtn::before{content:"\2197";font-size:15px}
+    #fullscreenBtn::before{content:"\26F6";font-size:15px}
   }
   @media (prefers-reduced-motion:reduce){.logo .dot{animation:none}}
+  body{overflow-x:clip}
+  #langSelect{max-width:170px}
+  [dir="rtl"] .panel{box-shadow:-8px 8px 0 var(--ink)}
+  [dir="rtl"] .winner-card{box-shadow:-10px 10px 0 var(--ink)}
+  [dir="rtl"] textarea,[dir="rtl"] select{text-align:right}
+  [dir="rtl"] .history li{direction:rtl}
+  @media (max-width:900px){[dir="rtl"] .panel{box-shadow:-6px 6px 0 var(--ink)}}
 </style>
 </head>
 <body>
@@ -189,6 +202,13 @@
     <select class="ghost-btn" id="langSelect" aria-label="Language">
       <option value="en">English</option>
       <option value="id">Bahasa Indonesia</option>
+      <option value="ms">Bahasa Melayu</option>
+      <option value="es">Español</option>
+      <option value="nl">Nederlands</option>
+      <option value="ko">한국어</option>
+      <option value="ja">日本語</option>
+      <option value="zh">中文</option>
+      <option value="ar">العربية</option>
     </select>
     <button class="ghost-btn" id="soundBtn" type="button"></button>
     <button class="ghost-btn" id="darkBtn" type="button"></button>
@@ -305,7 +325,7 @@ const STRINGS = {
     share: "Share list", fullscreen: "Fullscreen",
     soundOn: "Sound on", soundOff: "Sound off",
     darkOn: "Dark mode", darkOff: "Light mode",
-    spin: "Spin the wheel", spinning: "Spinning...", needTwo: "Add at least two names",
+    spin: "Spin the wheel", spinning: "Spinning...", needTwo: "Add at least two names", hub: "SPIN",
     namesTitle: "Names",
     namesIntro: "One name per line. Teachers, giveaways, door prizes, who buys coffee. Twirl handles it all, no sign up needed.",
     listLabel: "Saved list", newList: "New list", renameList: "Rename", deleteList: "Delete list",
@@ -339,14 +359,15 @@ const STRINGS = {
     shareBar: "Share link is in the address bar. Copy it from there.",
     noFullscreen: "Fullscreen is not available here.",
     serverError: "The server could not pick a winner.",
-    genericError: "Something went wrong. Try again.", undo: "Undo", undone: "Restored.", fileError: "That file could not be read."
+    genericError: "Something went wrong. Try again.", undo: "Undo", undone: "Restored.", fileError: "That file could not be read.",
+    wheelLabel: "Name wheel", languageLabel: "Language"
   },
   id: {
     title: "Twirl. Putar rodanya, pilih satu nama.",
     share: "Bagikan daftar", fullscreen: "Layar penuh",
     soundOn: "Suara nyala", soundOff: "Suara mati",
     darkOn: "Mode gelap", darkOff: "Mode terang",
-    spin: "Putar roda", spinning: "Berputar...", needTwo: "Tambahkan minimal dua nama",
+    spin: "Putar roda", spinning: "Berputar...", needTwo: "Tambahkan minimal dua nama", hub: "PUTAR",
     namesTitle: "Nama",
     namesIntro: "Satu nama per baris. Guru memilih siswa, giveaway, doorprize, siapa yang traktir kopi. Semua bisa, tanpa daftar akun.",
     listLabel: "Daftar tersimpan", newList: "Daftar baru", renameList: "Ganti nama", deleteList: "Hapus daftar",
@@ -380,7 +401,302 @@ const STRINGS = {
     shareBar: "Tautan berbagi ada di address bar. Salin dari sana.",
     noFullscreen: "Layar penuh tidak tersedia di sini.",
     serverError: "Server tidak bisa memilih pemenang.",
-    genericError: "Ada yang salah. Coba lagi ya.", undo: "Urungkan", undone: "Dikembalikan.", fileError: "File itu tidak bisa dibaca."
+    genericError: "Ada yang salah. Coba lagi ya.", undo: "Urungkan", undone: "Dikembalikan.", fileError: "File itu tidak bisa dibaca.",
+    wheelLabel: "Roda nama", languageLabel: "Bahasa"
+  },
+  ko: {
+    title: "Twirl. 룰렛을 돌려 이름을 뽑으세요.",
+    share: "목록 공유", fullscreen: "전체 화면",
+    soundOn: "소리 켜기", soundOff: "소리 끄기",
+    darkOn: "다크 모드", darkOff: "라이트 모드",
+    spin: "룰렛 돌리기", spinning: "돌아가는 중...", needTwo: "이름을 두 개 이상 넣어 주세요", hub: "돌리기",
+    namesTitle: "이름",
+    namesIntro: "한 줄에 이름 하나씩 넣어 주세요. 수업에서 학생 뽑기, 경품 추첨, 커피 살 사람 정하기까지, 가입 없이 바로 쓸 수 있어요.",
+    listLabel: "저장된 목록", newList: "새 목록", renameList: "이름 바꾸기", deleteList: "목록 삭제",
+    listNamePrompt: "이 목록의 이름", defaultList: "내 목록", sharedList: "공유된 목록",
+    listCreated: "새 목록을 만들었어요.", listRenamed: "목록 이름을 바꿨어요.", listDeleted: "목록을 삭제했어요.",
+    keepOneList: "목록을 하나는 남겨 주세요.",
+    namesPlaceholder: "이름을 입력하고 Enter, 다음 이름을 입력하세요",
+    weightNote: "팁: 같은 이름을 두 번 쓰면 칸이 두 개가 되어 당첨 확률이 두 배가 돼요. 세 번 쓰면 세 배, 이런 식이에요.",
+    shuffle: "순서 섞기", sort: "가나다순 정렬", example: "예시 이름", clear: "모두 지우기",
+    importTitle: "이름 가져오기",
+    importNote: "CSV나 TXT 파일을 올리거나, 스프레드시트에서 복사한 행을 이름 칸에 바로 붙여넣으세요. 탭, 쉼표, 줄바꿈 모두 돼요.",
+    importReplace: "지금 이름으로 교체", importAdd: "지금 이름에 추가",
+    importButton: "파일 올리기",
+    imported: function(n){ return "이름 " + n + "개를 가져왔어요."; },
+    importEmpty: "그 파일에서 이름을 찾지 못했어요.",
+    pasted: function(n){ return "이름 " + n + "개를 붙여넣었어요."; },
+    themeTitle: "모양", paletteLabel: "룰렛 색상",
+    palettes: { classic:"클래식", pastel:"파스텔", ocean:"바다", sunset:"노을", forest:"숲" },
+    centerLabel: "가운데 이미지", centerUpload: "이미지 올리기", centerRemove: "이미지 지우기",
+    centerSaved: "가운데 이미지를 이 기기에 저장했어요.", centerRemoved: "가운데 이미지를 지웠어요.",
+    centerTooBig: "이미지가 너무 커서 여기에 저장할 수 없어요. 더 작은 이미지를 써 보세요.",
+    historyTitle: "당첨자", historyEmpty: "아직 당첨자가 없어요. 한 번 돌려 보세요.",
+    winnerLabel: "당첨자가 나왔어요",
+    winnerSub: function(n){ return "이름 " + n + "개 중에서 Twirl 서버가 뽑았어요."; },
+    again: "다시 돌리기", removeWinner: "당첨자 빼기", close: "닫기",
+    removed: function(name){ return name + " 님을 룰렛에서 뺐어요."; },
+    count: function(n){ return "룰렛에 이름 " + n + "개"; },
+    addNames: "이름을 먼저 넣어 주세요",
+    shareFirst: "이름을 먼저 넣은 뒤 공유해 주세요.",
+    shareCopied: "공유 링크를 복사했어요. 링크를 여는 사람은 이 목록을 받아요.",
+    shareBar: "공유 링크가 주소창에 있어요. 거기서 복사하세요.",
+    noFullscreen: "여기서는 전체 화면을 쓸 수 없어요.",
+    serverError: "서버가 당첨자를 뽑지 못했어요.",
+    genericError: "문제가 생겼어요. 다시 시도해 주세요.", undo: "되돌리기", undone: "복원했어요.", fileError: "그 파일을 읽을 수 없었어요.",
+    wheelLabel: "이름 룰렛", languageLabel: "언어"
+  },
+  zh: {
+    title: "Twirl。转转盘，抽名字。",
+    share: "分享名单", fullscreen: "全屏",
+    soundOn: "打开声音", soundOff: "关闭声音",
+    darkOn: "深色模式", darkOff: "浅色模式",
+    spin: "转动转盘", spinning: "转动中...", needTwo: "请至少添加两个名字", hub: "转",
+    namesTitle: "名字",
+    namesIntro: "每行一个名字。老师抽学生、抽奖、决定谁请喝咖啡，都能用，不用注册。",
+    listLabel: "已保存的名单", newList: "新建名单", renameList: "重命名", deleteList: "删除名单",
+    listNamePrompt: "这个名单的名字", defaultList: "我的名单", sharedList: "分享的名单",
+    listCreated: "新名单已创建。", listRenamed: "名单已重命名。", listDeleted: "名单已删除。",
+    keepOneList: "请至少保留一个名单。",
+    namesPlaceholder: "输入一个名字，按回车，再输入下一个",
+    weightNote: "小提示：同一个名字写两次，就会占两个格子，中奖机会翻倍。写三次也一样，依此类推。",
+    shuffle: "打乱顺序", sort: "按拼音排序", example: "示例名字", clear: "全部清空",
+    importTitle: "导入名字",
+    importNote: "上传 CSV 或 TXT 文件，或者把表格里的行直接粘贴到名字框里。制表符、逗号和换行都可以。",
+    importReplace: "替换当前名字", importAdd: "添加到当前名字",
+    importButton: "上传文件",
+    imported: function(n){ return "已导入 " + n + " 个名字。"; },
+    importEmpty: "那个文件里没有找到名字。",
+    pasted: function(n){ return "已粘贴 " + n + " 个名字。"; },
+    themeTitle: "外观", paletteLabel: "转盘颜色",
+    palettes: { classic:"经典", pastel:"粉彩", ocean:"海洋", sunset:"晚霞", forest:"森林" },
+    centerLabel: "转盘中心图片", centerUpload: "上传图片", centerRemove: "删除图片",
+    centerSaved: "中心图片已保存在这台设备上。", centerRemoved: "中心图片已删除。",
+    centerTooBig: "这张图片太大了，没法保存在这里。换一张小一点的吧。",
+    historyTitle: "获奖者", historyEmpty: "还没有获奖者。转一次试试。",
+    winnerLabel: "获奖者诞生了",
+    winnerSub: function(n){ return "由 Twirl 服务器从 " + n + " 个名字中抽出。"; },
+    again: "再转一次", removeWinner: "移除获奖者", close: "关闭",
+    removed: function(name){ return name + " 已从转盘中移除。"; },
+    count: function(n){ return "转盘上有 " + n + " 个名字"; },
+    addNames: "先添加一些名字",
+    shareFirst: "先添加名字，再分享。",
+    shareCopied: "分享链接已复制。打开链接的人就能看到这份名单。",
+    shareBar: "分享链接在地址栏里，从那里复制吧。",
+    noFullscreen: "这里没法使用全屏。",
+    serverError: "服务器没能抽出获奖者。",
+    genericError: "出了点问题，再试一次吧。", undo: "撤销", undone: "已恢复。", fileError: "那个文件读不了。",
+    wheelLabel: "名字转盘", languageLabel: "语言"
+  },
+  ja: {
+    title: "Twirl。ルーレットを回して名前を決めよう。",
+    share: "リストを共有", fullscreen: "全画面",
+    soundOn: "音をオン", soundOff: "音をオフ",
+    darkOn: "ダークモード", darkOff: "ライトモード",
+    spin: "ルーレットを回す", spinning: "回転中...", needTwo: "名前を2つ以上入れてください", hub: "回す",
+    namesTitle: "名前",
+    namesIntro: "1行に1人ずつ入れてください。授業での指名、プレゼント抽選、コーヒーをおごる人決めまで、登録なしで使えます。",
+    listLabel: "保存したリスト", newList: "新しいリスト", renameList: "名前を変更", deleteList: "リストを削除",
+    listNamePrompt: "このリストの名前", defaultList: "マイリスト", sharedList: "共有リスト",
+    listCreated: "新しいリストを作りました。", listRenamed: "リスト名を変更しました。", listDeleted: "リストを削除しました。",
+    keepOneList: "リストは1つ以上残してください。",
+    namesPlaceholder: "名前を入れてEnter、次の名前を入れてください",
+    weightNote: "ヒント：同じ名前を2回書くとマスが2つになり、当たる確率が2倍になります。3回なら3倍、という具合です。",
+    shuffle: "順番を混ぜる", sort: "あいうえお順", example: "名前の例", clear: "すべて消す",
+    importTitle: "名前を取り込む",
+    importNote: "CSVやTXTファイルをアップロードするか、表計算ソフトの行を名前欄にそのまま貼り付けてください。タブ、カンマ、改行のどれでも大丈夫です。",
+    importReplace: "今の名前と入れ替える", importAdd: "今の名前に追加する",
+    importButton: "ファイルをアップロード",
+    imported: function(n){ return n + "件の名前を取り込みました。"; },
+    importEmpty: "そのファイルに名前が見つかりませんでした。",
+    pasted: function(n){ return n + "件の名前を貼り付けました。"; },
+    themeTitle: "見た目", paletteLabel: "ルーレットの色",
+    palettes: { classic:"クラシック", pastel:"パステル", ocean:"海", sunset:"夕焼け", forest:"森" },
+    centerLabel: "真ん中の画像", centerUpload: "画像をアップロード", centerRemove: "画像を削除",
+    centerSaved: "真ん中の画像をこの端末に保存しました。", centerRemoved: "真ん中の画像を削除しました。",
+    centerTooBig: "画像が大きすぎてここに保存できません。小さい画像で試してください。",
+    historyTitle: "当選者", historyEmpty: "まだ当選者はいません。回してみましょう。",
+    winnerLabel: "当選者が決まりました",
+    winnerSub: function(n){ return n + "件の名前からTwirlサーバーが選びました。"; },
+    again: "もう一度回す", removeWinner: "当選者を外す", close: "閉じる",
+    removed: function(name){ return name + "さんをルーレットから外しました。"; },
+    count: function(n){ return "ルーレットに" + n + "件の名前"; },
+    addNames: "まず名前を入れてください",
+    shareFirst: "まず名前を入れてから共有してください。",
+    shareCopied: "共有リンクをコピーしました。開いた人はこのリストを受け取ります。",
+    shareBar: "共有リンクはアドレスバーにあります。そこからコピーしてください。",
+    noFullscreen: "ここでは全画面を使えません。",
+    serverError: "サーバーが当選者を選べませんでした。",
+    genericError: "問題が起きました。もう一度試してください。", undo: "元に戻す", undone: "戻しました。", fileError: "そのファイルを読めませんでした。",
+    wheelLabel: "名前ルーレット", languageLabel: "言語"
+  },
+  es: {
+    title: "Twirl. Gira la ruleta y elige un nombre.",
+    share: "Compartir lista", fullscreen: "Pantalla completa",
+    soundOn: "Activar sonido", soundOff: "Silenciar",
+    darkOn: "Modo oscuro", darkOff: "Modo claro",
+    spin: "Girar la ruleta", spinning: "Girando...", needTwo: "Añade al menos dos nombres", hub: "GIRAR",
+    namesTitle: "Nombres",
+    namesIntro: "Un nombre por línea. Para elegir alumnos en clase, sorteos, premios o quién paga el café. Sin registrarte.",
+    listLabel: "Lista guardada", newList: "Nueva lista", renameList: "Renombrar", deleteList: "Borrar lista",
+    listNamePrompt: "Nombre de esta lista", defaultList: "Mi lista", sharedList: "Lista compartida",
+    listCreated: "Nueva lista creada.", listRenamed: "Lista renombrada.", listDeleted: "Lista borrada.",
+    keepOneList: "Deja al menos una lista.",
+    namesPlaceholder: "Escribe un nombre, pulsa Enter y escribe el siguiente",
+    weightNote: "Consejo: si escribes un nombre dos veces, ocupa dos casillas y su probabilidad se duplica. Tres veces, el triple, y así.",
+    shuffle: "Mezclar", sort: "Ordenar de la A a la Z", example: "Nombres de ejemplo", clear: "Borrar todo",
+    importTitle: "Importar nombres",
+    importNote: "Sube un archivo CSV o TXT, o pega filas de una hoja de cálculo directamente en el cuadro de nombres. Valen tabulaciones, comas y saltos de línea.",
+    importReplace: "Reemplazar los nombres actuales", importAdd: "Añadir a los nombres actuales",
+    importButton: "Subir archivo",
+    imported: function(n){ return n === 1 ? "1 nombre importado." : n + " nombres importados."; },
+    importEmpty: "No se encontraron nombres en ese archivo.",
+    pasted: function(n){ return n === 1 ? "1 nombre pegado." : n + " nombres pegados."; },
+    themeTitle: "Aspecto", paletteLabel: "Colores de la ruleta",
+    palettes: { classic:"Clásico", pastel:"Pastel", ocean:"Océano", sunset:"Atardecer", forest:"Bosque" },
+    centerLabel: "Imagen central", centerUpload: "Subir imagen", centerRemove: "Quitar imagen",
+    centerSaved: "Imagen central guardada en este dispositivo.", centerRemoved: "Imagen central eliminada.",
+    centerTooBig: "Esa imagen es demasiado grande para guardarla aquí. Prueba con una más pequeña.",
+    historyTitle: "Ganadores", historyEmpty: "Todavía no hay ganadores. Gira una vez.",
+    winnerLabel: "Tenemos ganador",
+    winnerSub: function(n){ return "Elegido entre " + n + " nombres por el servidor de Twirl."; },
+    again: "Girar otra vez", removeWinner: "Quitar al ganador", close: "Cerrar",
+    removed: function(name){ return name + " salió de la ruleta."; },
+    count: function(n){ return n === 1 ? "1 nombre en la ruleta" : n + " nombres en la ruleta"; },
+    addNames: "Añade algunos nombres",
+    shareFirst: "Añade nombres primero y luego comparte.",
+    shareCopied: "Enlace copiado. Quien lo abra recibirá esta lista.",
+    shareBar: "El enlace está en la barra de direcciones. Cópialo desde ahí.",
+    noFullscreen: "La pantalla completa no está disponible aquí.",
+    serverError: "El servidor no pudo elegir un ganador.",
+    genericError: "Algo salió mal. Inténtalo otra vez.", undo: "Deshacer", undone: "Restaurado.", fileError: "No se pudo leer ese archivo.",
+    wheelLabel: "Ruleta de nombres", languageLabel: "Idioma"
+  },
+  ms: {
+    title: "Twirl. Putar roda, pilih satu nama.",
+    share: "Kongsi senarai", fullscreen: "Skrin penuh",
+    soundOn: "Bunyi hidup", soundOff: "Bunyi mati",
+    darkOn: "Mod gelap", darkOff: "Mod cerah",
+    spin: "Putar roda", spinning: "Berputar...", needTwo: "Tambah sekurang-kurangnya dua nama", hub: "PUTAR",
+    namesTitle: "Nama",
+    namesIntro: "Satu nama setiap baris. Guru memilih pelajar, cabutan hadiah, siapa belanja kopi. Semua boleh, tanpa daftar akaun.",
+    listLabel: "Senarai tersimpan", newList: "Senarai baharu", renameList: "Tukar nama", deleteList: "Padam senarai",
+    listNamePrompt: "Nama senarai ini", defaultList: "Senarai saya", sharedList: "Senarai bersama",
+    listCreated: "Senarai baharu dicipta.", listRenamed: "Nama senarai ditukar.", listDeleted: "Senarai dipadam.",
+    keepOneList: "Tinggalkan sekurang-kurangnya satu senarai.",
+    namesPlaceholder: "Taip nama, tekan Enter, taip nama seterusnya",
+    weightNote: "Petua: tulis nama yang sama dua kali, dia dapat dua bahagian, jadi peluangnya berganda. Tiga kali pun sama, dan seterusnya.",
+    shuffle: "Kacau urutan", sort: "Susun A hingga Z", example: "Nama contoh", clear: "Kosongkan semua",
+    importTitle: "Import nama",
+    importNote: "Muat naik fail CSV atau TXT, atau tampal baris daripada hamparan terus ke kotak nama. Tab, koma dan baris baharu semuanya boleh.",
+    importReplace: "Ganti nama sekarang", importAdd: "Tambah pada nama sekarang",
+    importButton: "Muat naik fail",
+    imported: function(n){ return n + " nama berjaya diimport."; },
+    importEmpty: "Tiada nama dalam fail itu.",
+    pasted: function(n){ return n + " nama berjaya ditampal."; },
+    themeTitle: "Rupa", paletteLabel: "Warna roda",
+    palettes: { classic:"Klasik", pastel:"Pastel", ocean:"Laut", sunset:"Senja", forest:"Hutan" },
+    centerLabel: "Gambar tengah roda", centerUpload: "Muat naik gambar", centerRemove: "Buang gambar",
+    centerSaved: "Gambar tengah tersimpan pada peranti ini.", centerRemoved: "Gambar tengah dibuang.",
+    centerTooBig: "Gambar itu terlalu besar untuk disimpan di sini. Cuba yang lebih kecil.",
+    historyTitle: "Pemenang", historyEmpty: "Belum ada pemenang. Cuba putar sekali.",
+    winnerLabel: "Kita ada pemenang",
+    winnerSub: function(n){ return "Dipilih daripada " + n + " nama oleh pelayan Twirl."; },
+    again: "Putar lagi", removeWinner: "Buang pemenang", close: "Tutup",
+    removed: function(name){ return name + " dibuang daripada roda."; },
+    count: function(n){ return n + " nama pada roda"; },
+    addNames: "Tambah nama dahulu",
+    shareFirst: "Tambah nama dahulu, baru kongsi.",
+    shareCopied: "Pautan kongsi disalin. Sesiapa yang membukanya akan dapat senarai ini.",
+    shareBar: "Pautan kongsi ada pada bar alamat. Salin dari sana.",
+    noFullscreen: "Skrin penuh tidak tersedia di sini.",
+    serverError: "Pelayan tidak dapat memilih pemenang.",
+    genericError: "Ada masalah. Cuba lagi ya.", undo: "Buat asal", undone: "Dipulihkan.", fileError: "Fail itu tidak dapat dibaca.",
+    wheelLabel: "Roda nama", languageLabel: "Bahasa"
+  },
+  ar: {
+    title: "Twirl. أدر العجلة واختر اسمًا.",
+    share: "مشاركة القائمة", fullscreen: "ملء الشاشة",
+    soundOn: "تشغيل الصوت", soundOff: "كتم الصوت",
+    darkOn: "الوضع الداكن", darkOff: "الوضع الفاتح",
+    spin: "أدر العجلة", spinning: "تدور الآن...", needTwo: "أضف اسمين على الأقل", hub: "أدر",
+    namesTitle: "الأسماء",
+    namesIntro: "اسم واحد في كل سطر. لاختيار الطلاب في الصف، والسحوبات، ومن يدفع ثمن القهوة. كل ذلك بدون تسجيل.",
+    listLabel: "القائمة المحفوظة", newList: "قائمة جديدة", renameList: "إعادة تسمية", deleteList: "حذف القائمة",
+    listNamePrompt: "اسم هذه القائمة", defaultList: "قائمتي", sharedList: "قائمة مشتركة",
+    listCreated: "تم إنشاء قائمة جديدة.", listRenamed: "تم تغيير اسم القائمة.", listDeleted: "تم حذف القائمة.",
+    keepOneList: "اترك قائمة واحدة على الأقل.",
+    namesPlaceholder: "اكتب اسمًا واضغط Enter ثم اكتب الاسم التالي",
+    weightNote: "نصيحة: اكتب الاسم نفسه مرتين فيحصل على خانتين وتتضاعف فرصته. وثلاث مرات تعني ثلاثة أضعاف، وهكذا.",
+    shuffle: "خلط الترتيب", sort: "ترتيب أبجدي", example: "أسماء للتجربة", clear: "مسح الكل",
+    importTitle: "استيراد الأسماء",
+    importNote: "ارفع ملف CSV أو TXT، أو الصق صفوفًا من جدول بيانات مباشرة في مربع الأسماء. علامات الجدولة والفواصل والأسطر الجديدة كلها تعمل.",
+    importReplace: "استبدال الأسماء الحالية", importAdd: "إضافة إلى الأسماء الحالية",
+    importButton: "رفع ملف",
+    imported: function(n){ return "تم استيراد " + n + " من الأسماء."; },
+    importEmpty: "لم نجد أسماء في ذلك الملف.",
+    pasted: function(n){ return "تم لصق " + n + " من الأسماء."; },
+    themeTitle: "المظهر", paletteLabel: "ألوان العجلة",
+    palettes: { classic:"كلاسيكي", pastel:"باستيل", ocean:"محيط", sunset:"غروب", forest:"غابة" },
+    centerLabel: "صورة وسط العجلة", centerUpload: "رفع صورة", centerRemove: "إزالة الصورة",
+    centerSaved: "حُفظت صورة الوسط على هذا الجهاز.", centerRemoved: "أُزيلت صورة الوسط.",
+    centerTooBig: "هذه الصورة كبيرة جدًا لحفظها هنا. جرّب صورة أصغر.",
+    historyTitle: "الفائزون", historyEmpty: "لا فائزين بعد. جرّب أن تدير العجلة.",
+    winnerLabel: "لدينا فائز",
+    winnerSub: function(n){ return "اختاره خادم Twirl من بين " + n + " من الأسماء."; },
+    again: "أدر مرة أخرى", removeWinner: "إزالة الفائز", close: "إغلاق",
+    removed: function(name){ return "أُزيل " + name + " من العجلة."; },
+    count: function(n){ return n + " من الأسماء على العجلة"; },
+    addNames: "أضف بعض الأسماء أولًا",
+    shareFirst: "أضف الأسماء أولًا ثم شارك.",
+    shareCopied: "نُسخ رابط المشاركة. من يفتحه سيحصل على هذه القائمة.",
+    shareBar: "رابط المشاركة موجود في شريط العنوان. انسخه من هناك.",
+    noFullscreen: "ملء الشاشة غير متاح هنا.",
+    serverError: "لم يتمكن الخادم من اختيار فائز.",
+    genericError: "حدث خطأ ما. حاول مرة أخرى.", undo: "تراجع", undone: "تمت الاستعادة.", fileError: "تعذّرت قراءة ذلك الملف.",
+    wheelLabel: "عجلة الأسماء", languageLabel: "اللغة"
+  },
+  nl: {
+    title: "Twirl. Draai aan het rad en kies een naam.",
+    share: "Lijst delen", fullscreen: "Volledig scherm",
+    soundOn: "Geluid aan", soundOff: "Geluid uit",
+    darkOn: "Donkere modus", darkOff: "Lichte modus",
+    spin: "Draai aan het rad", spinning: "Aan het draaien...", needTwo: "Voeg minstens twee namen toe", hub: "DRAAI",
+    namesTitle: "Namen",
+    namesIntro: "Eén naam per regel. Voor het kiezen van leerlingen, winacties, prijzen of wie de koffie betaalt. Zonder account aan te maken.",
+    listLabel: "Opgeslagen lijst", newList: "Nieuwe lijst", renameList: "Hernoemen", deleteList: "Lijst verwijderen",
+    listNamePrompt: "Naam voor deze lijst", defaultList: "Mijn lijst", sharedList: "Gedeelde lijst",
+    listCreated: "Nieuwe lijst gemaakt.", listRenamed: "Lijst hernoemd.", listDeleted: "Lijst verwijderd.",
+    keepOneList: "Houd minstens één lijst over.",
+    namesPlaceholder: "Typ een naam, druk op Enter en typ de volgende",
+    weightNote: "Tip: schrijf een naam twee keer en hij krijgt twee vakken, dus dubbele kans. Drie keer is drie keer zoveel kans, enzovoort.",
+    shuffle: "Schudden", sort: "Sorteer A tot Z", example: "Voorbeeldnamen", clear: "Alles wissen",
+    importTitle: "Namen importeren",
+    importNote: "Upload een CSV- of TXT-bestand, of plak rijen uit een spreadsheet rechtstreeks in het namenveld. Tabs, komma's en nieuwe regels werken allemaal.",
+    importReplace: "Huidige namen vervangen", importAdd: "Toevoegen aan huidige namen",
+    importButton: "Bestand uploaden",
+    imported: function(n){ return n === 1 ? "1 naam geïmporteerd." : n + " namen geïmporteerd."; },
+    importEmpty: "Geen namen gevonden in dat bestand.",
+    pasted: function(n){ return n === 1 ? "1 naam geplakt." : n + " namen geplakt."; },
+    themeTitle: "Uiterlijk", paletteLabel: "Kleuren van het rad",
+    palettes: { classic:"Klassiek", pastel:"Pastel", ocean:"Oceaan", sunset:"Zonsondergang", forest:"Bos" },
+    centerLabel: "Afbeelding in het midden", centerUpload: "Afbeelding uploaden", centerRemove: "Afbeelding verwijderen",
+    centerSaved: "Afbeelding in het midden opgeslagen op dit apparaat.", centerRemoved: "Afbeelding in het midden verwijderd.",
+    centerTooBig: "Die afbeelding is te groot om hier op te slaan. Probeer een kleinere.",
+    historyTitle: "Winnaars", historyEmpty: "Nog geen winnaars. Geef het rad een draai.",
+    winnerLabel: "We hebben een winnaar",
+    winnerSub: function(n){ return "Gekozen uit " + n + " namen door de Twirl-server."; },
+    again: "Nog een keer draaien", removeWinner: "Winnaar verwijderen", close: "Sluiten",
+    removed: function(name){ return name + " is van het rad verwijderd."; },
+    count: function(n){ return n === 1 ? "1 naam op het rad" : n + " namen op het rad"; },
+    addNames: "Voeg eerst namen toe",
+    shareFirst: "Voeg eerst namen toe en deel daarna.",
+    shareCopied: "Deellink gekopieerd. Wie hem opent, krijgt deze lijst.",
+    shareBar: "De deellink staat in de adresbalk. Kopieer hem daarvandaan.",
+    noFullscreen: "Volledig scherm is hier niet beschikbaar.",
+    serverError: "De server kon geen winnaar kiezen.",
+    genericError: "Er ging iets mis. Probeer het opnieuw.", undo: "Ongedaan maken", undone: "Hersteld.", fileError: "Dat bestand kon niet worden gelezen.",
+    wheelLabel: "Namenrad", languageLabel: "Taal"
   }
 };
 
@@ -397,7 +713,8 @@ let rotation = 0, spinning = false, lastWinner = null, spinSnapshot = null, last
 let winners = loadHistory();
 
 function loadSettings(){
-  const browserLang = (navigator.language || "en").toLowerCase().startsWith("id") ? "id" : "en";
+  const navLang = (navigator.language || "en").toLowerCase();
+  const browserLang = ["id","ms","es","nl","ko","ja","zh","ar"].find(code => navLang.startsWith(code)) || (navLang.startsWith("in") ? "id" : "en");
   const fallback = { lang:browserLang, palette:"classic", dark:false, muted:false, centerImage:"" };
   try { return Object.assign(fallback, JSON.parse(localStorage.getItem(SETTINGS_KEY)) || {}); }
   catch(e){ return fallback; }
@@ -406,6 +723,7 @@ function saveSettings(){
   try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); return true; }
   catch(e){ return false; }
 }
+if (!STRINGS[settings.lang]) settings.lang = "en";
 function t(){ return STRINGS[settings.lang] || STRINGS.en; }
 function colors(){ return PALETTES[settings.palette] || PALETTES.classic; }
 
@@ -851,6 +1169,10 @@ function applyCenterImage(){
 function applyLanguage(){
   const s = t();
   document.documentElement.lang = settings.lang;
+  document.documentElement.dir = settings.lang === "ar" ? "rtl" : "ltr";
+  $("langSelect").setAttribute("aria-label", s.languageLabel);
+  canvas.setAttribute("aria-label", s.wheelLabel);
+  hubBtn.querySelector("span").textContent = s.hub;
   document.title = s.title;
   $("shareBtn").textContent = s.share;
   $("fullscreenBtn").textContent = s.fullscreen;
